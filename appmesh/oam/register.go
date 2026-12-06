@@ -113,7 +113,7 @@ func loadMeshmodelComponents(basepath string) ([]meshmodelDefinitionPathSet, err
 // RegisterTraits will register all of the trait definitions
 // present in the path oam/traits
 //
-// Registeration process will send POST request to $runtime/api/oam/trait
+// Registration process will send POST request to $runtime/api/oam/trait
 // func RegisterTraits(runtime, host string) error {
 // 	oamRDP := []adapter.OAMRegistrantDefinitionPath{}
 
@@ -178,7 +178,7 @@ func init() {
 	var err error
 	pathSets, err = load(WorkloadPath)
 	if err != nil {
-		fmt.Printf("Could not load definitions and schemas for static component registeration: %v", err.Error())
+		fmt.Printf("Could not load definitions and schemas for static component registration: %v", err.Error())
 		return
 	}
 }

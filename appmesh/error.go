@@ -130,7 +130,7 @@ func ErrProcessOAM(err error) error {
 	return errors.New(ErrProcessOAMCode, errors.Alert, []string{"error performing OAM operations"}, []string{err.Error()}, []string{}, []string{})
 }
 
-// ErrLoadNamespaceToMesh identifies the inability to label the appropropriate namespace
+// ErrLoadNamespaceToMesh identifies the inability to label the appropriate namespace
 func ErrLoadNamespaceToMesh(err error) error {
 	return errors.New(ErrLoadNamespaceToMeshCode, errors.Alert, []string{"Could not label the appropriate namespace"}, []string{err.Error()}, []string{}, []string{})
 }
